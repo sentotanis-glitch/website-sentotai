@@ -17,6 +17,12 @@ for (const relative of ['index.html','src/data.js','src/app.js','src/styles.css'
   const from = path.join(ROOT, relative), to = path.join(PUBLIC, relative);
   fs.mkdirSync(path.dirname(to), {recursive:true}); fs.copyFileSync(from, to);
 }
+// Berkas bantu katalog WA Business ikut bisa diunduh dari situs bila ada
+// di repo (opsional — dilewati diam-diam bila belum dibuat).
+for (const relative of ['katalog-meta.csv','katalog-wa.html','katalog-wa.txt']) {
+  const from = path.join(ROOT, relative);
+  if (fs.existsSync(from)) fs.copyFileSync(from, path.join(PUBLIC, relative));
+}
 function copyImages(dir) {
   if (!fs.existsSync(dir)) return;
   for (const e of fs.readdirSync(dir, {withFileTypes:true})) {
