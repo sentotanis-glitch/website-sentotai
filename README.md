@@ -109,6 +109,16 @@ Catatan:
   ubah barisnya di CSV lalu unggah ulang, atau edit langsung di Commerce Manager.
 - Buat ulang feed kapan saja: `node scripts/katalog-meta.cjs`.
 
+**Bila katalog tidak bisa dihubungkan ke nomor WA** (nomor tidak muncul di WhatsApp Manager):
+penyebabnya nomor baru terdaftar di **aplikasi** WA Business, sedangkan menu sambung katalog hanya
+melihat **WhatsApp Business Account di platform (API)**. Solusinya: daftarkan nomor lewat **mode
+koeksistensi** (aplikasi tetap bisa dipakai) melalui alur *Embedded Signup* — pilih
+"Connect a WhatsApp Business App". Syarat: aplikasi WA Business versi ≥ 2.24.17, nomor sudah aktif
+dipakai ±7 hari, dan punya Meta Business Portfolio. Setelah nomor terdaftar, sambungkan katalog dari
+WhatsApp Manager → Katalog → Pilih katalog, lalu **nyalakan visibilitas katalog** untuk nomor itu.
+Satu akun WA hanya bisa memakai satu katalog. Catatan koeksistensi: daftar siaran menjadi baca-saja
+dan pesan sementara/sekali-lihat dinonaktifkan untuk chat pribadi; buka aplikasi minimal 2 minggu sekali.
+
 ## 2. Isi repository
 
 | Berkas / folder | Keterangan |
