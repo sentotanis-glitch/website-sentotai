@@ -219,7 +219,7 @@ section{padding:64px 0}
 }
 
 /* ---------- KATALOG ---------- */
-.catalog{background:linear-gradient(180deg,#fff,var(--cream))}
+.catalog{background:linear-gradient(180deg,#fff,var(--cream));padding-top:38px}
 .toolbar{
   display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px;
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow-sm)

@@ -68,7 +68,13 @@ const IKON = {
   box: '<path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v9l9 5 9-5V8"/><path d="M12 13v9"/>',
   file: '<path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/>',
   hand: '<path d="M8 12V5a2 2 0 1 1 4 0v6"/><path d="M12 11V4a2 2 0 1 1 4 0v8"/><path d="M16 12V7a2 2 0 1 1 4 0v9a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6v-4a2 2 0 1 1 4 0"/>',
-  star: '<path d="M12 2l2.9 6.3 6.9.8-5 4.7 1.3 6.8L12 17.5 5.9 20.6 7.2 13.8 2.2 9.1l6.9-.8z"/>'
+  star: '<path d="M12 2l2.9 6.3 6.9.8-5 4.7 1.3 6.8L12 17.5 5.9 20.6 7.2 13.8 2.2 9.1l6.9-.8z"/>',
+  dumbbell: '<path d="M6.5 6.5v11M17.5 6.5v11M4 8.5v7M20 8.5v7M6.5 12h11"/>',
+  activity: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+  bike: '<circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+  wrench: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+  layers: '<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>'
 };
 const svg = (k, size = 18, stroke = true) =>
   `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IKON[k] || IKON.check}</svg>`;
@@ -78,7 +84,7 @@ let KERANJANG = [];
 try { KERANJANG = JSON.parse(storage.getItem("sa_keranjang") || "[]") || []; } catch (e) { KERANJANG = []; }
 let filterKategori = "semua";
 let kataKunci = "";
-let urutkan = "populer";
+let urutkan = "pilihan";
 
 const simpanKeranjang = () => { try { storage.setItem("sa_keranjang", JSON.stringify(KERANJANG)); } catch (e) {} };
 const totalItem = () => KERANJANG.reduce((s, i) => s + i.qty, 0);
@@ -319,6 +325,14 @@ function renderKeranjang() {
 const bukaDrawer = () => { $("#drawer").classList.add("show"); $("#overlay").classList.add("show"); document.body.style.overflow = "hidden"; };
 const tutupDrawer = () => { $("#drawer").classList.remove("show"); $("#overlay").classList.remove("show"); document.body.style.overflow = ""; };
 
+const KATEGORI_FITNESS = new Set(["commercial", "treadmill", "sepeda-statis", "home-gym", "fitness-outdoor", "dumbbell", "accessories", "sparepart", "rubber-flooring"]);
+const jaminanProduk = kat => KATEGORI_FITNESS.has(kat)
+  ? "Unit 100% original &amp; garansi resmi"
+  : (kat === "rumahtangga" ? "Aman dipakai sesuai petunjuk &amp; dipilih dari supplier terpercaya" : "Bebas alkohol &amp; dipilih dari supplier terpercaya");
+const pengirimanProduk = kat => KATEGORI_FITNESS.has(kat)
+  ? "Siap kirim &amp; pasang area Surabaya, Sidoarjo, Gresik · melayani seluruh Indonesia"
+  : `Dikirim dari ${esc(PROFIL.kota)} · bisa COD &amp; same-day Surabaya`;
+
 /* ---------- modal detail produk ---------- */
 function bukaDetail(id) {
   const p = PRODUK.find(x => x.id === id);
@@ -337,8 +351,8 @@ function bukaDetail(id) {
       <p style="font-size:.92rem;color:var(--ink-soft)">${esc(p.deskripsi)}</p>
       <div class="detail-meta">
         <div>${svg("check", 16)} Pilihan: ${esc(p.varian.join(", "))}</div>
-        <div>${svg("shield", 16)} ${p.kategori === "rumahtangga" ? "Aman dipakai sesuai petunjuk &amp; dipilih dari supplier terpercaya" : "Bebas alkohol &amp; dipilih dari supplier terpercaya"}</div>
-        <div>${svg("truck", 16)} Dikirim dari ${esc(PROFIL.kota)} · bisa COD &amp; same-day Surabaya</div>
+        <div>${svg("shield", 16)} ${jaminanProduk(p.kategori)}</div>
+        <div>${svg("truck", 16)} ${pengirimanProduk(p.kategori)}</div>
       </div>
       <div class="qtyline"><span class="lbl">Jumlah:</span>
         <div class="qty"><button id="dqMinus" aria-label="kurangi">−</button><span id="dqv">1</span><button id="dqPlus" aria-label="tambah">+</button></div>
