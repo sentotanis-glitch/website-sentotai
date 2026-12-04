@@ -8,7 +8,7 @@
    (Mengedit berkas ini langsung juga boleh, tapi lebih rawan salah ketik.)
    ===================================================================== */
 window.SA_DATA = {
-  _t: 1796423199880,   // penanda versi (diisi otomatis oleh build/admin)
+  _t: 1796423481948,   // penanda versi (diisi otomatis oleh build/admin)
 
   PROFIL: {
   brandJasa: "SENTOT AI",              // divisi jasa & teknologi
@@ -44,8 +44,6 @@ window.SA_DATA = {
   { id: "rubber-flooring", nama: "Rubber Flooring", ico: "layers" },
   { id: "pakaian", nama: "Pakaian Muslim",         ico: "shirt" },
   { id: "haji",    nama: "Perlengkapan Ibadah, Haji & Umroh", ico: "kaaba" },
-  { id: "parfum",  nama: "Minyak Wangi & Parfum",  ico: "drop" },
-  { id: "kosmetik",nama: "Kosmetik & Perawatan Tubuh", ico: "sparkle" },
   { id: "skincare", nama: "Skincare & Kecantikan", ico: "sparkle" },
   { id: "kewanitaan", nama: "Perawatan Kewanitaan", ico: "drop" },
   { id: "rumahtangga", nama: "Rumah Tangga", ico: "box" }
@@ -306,71 +304,6 @@ window.SA_DATA = {
     deskripsi: "Hijab voal segi empat dengan motif bunga halus dan jahitan tepi rapi (baby seam). Tidak menerawang, mudah dibentuk, nyaman dipakai seharian."
   },
 
-  {
-    id: "parfum-oud", nama: "Parfum Arab Oud Al-Layl 50 ml", kategori: "parfum",
-    harga: 185000, hargaCoret: 225000, gambar: "assets/img/parfum-arab.jpg",
-    galeri: ["assets/img/parfum-oud-b.jpg", "assets/img/parfum-oud-c.jpg"],
-    rating: 4.9, terjual: "230+", badge: "Favorit",
-    varian: ["Oud", "Musk", "Amber"],
-    deskripsi: "Parfum arab konsentrat tinggi (tanpa alkohol), aroma oud hangat dan tahan lama sampai seharian. Botol kaca mewah, cocok untuk hadiah."
-  },
-  {
-    id: "rollon-6in1", nama: "Minyak Wangi Roll-On Series 6 in 1", kategori: "parfum",
-    harga: 75000, hargaCoret: 95000, gambar: "assets/img/parfum-rollon.jpg",
-    galeri: ["assets/img/rollon-6in1-b.jpg", "assets/img/rollon-6in1-c.webp"],
-    rating: 4.8, terjual: "410+", badge: "Terlaris",
-    varian: ["Isi 6 botol (mix aroma)"],
-    deskripsi: "Minyak wangi roll-on praktis dibawa di tas atau kantong. Enam pilihan aroma: bunga, musk, oud, vanila, melati, dan sandalwood. Bebas alkohol."
-  },
-  {
-    id: "parfum-musk", nama: "Parfum Al-Rehab Floral Musk", kategori: "parfum",
-    harga: 65000, hargaCoret: 0, gambar: "assets/img/parfum-rollon.jpg",
-    galeri: ["assets/img/parfum-musk-b.jpg", "assets/img/parfum-musk-c.jpg"],
-    rating: 4.7, terjual: "190+", badge: "",
-    varian: ["Floral", "Musk Putih", "Rose"],
-    deskripsi: "Aroma lembut floral-musk yang tidak menyengat, disukai banyak pengguna parfum arab. Cocok untuk aktivitas harian dan setelah sholat."
-  },
-  {
-    id: "bakhoor", nama: "Bakhoor / Dupa Arab Premium", kategori: "parfum",
-    harga: 55000, hargaCoret: 0, gambar: "assets/img/parfum-arab.jpg",
-    galeri: ["assets/img/bakhoor-b.webp", "assets/img/bakhoor-c.webp"],
-    rating: 4.8, terjual: "150+", badge: "",
-    varian: ["50 gr", "100 gr"],
-    deskripsi: "Wewangian kayu gaharu khas Timur Tengah untuk mengharumkan rumah, ruang tamu, atau kamar. Wangi menenangkan, tahan lama, tanpa bau terbakar."
-  },
-  {
-    id: "skincare-glow", nama: "Paket Skincare Glow + Body Lotion", kategori: "kosmetik",
-    harga: 145000, hargaCoret: 189000, gambar: "assets/img/skincare.jpg",
-    galeri: ["assets/img/skincare-glow-b.jpg", "assets/img/skincare-glow-c.jpg"],
-    rating: 4.9, terjual: "280+", badge: "Promo",
-    varian: ["Kulit Normal", "Kulit Kering", "Kulit Berminyak"],
-    deskripsi: "Paket hemat: serum pencerah, pelembap, dan body lotion. Tekstur ringan, cepat meresap, membantu kulit tampak lebih cerah dan lembut setelah pemakaian rutin."
-  },
-  {
-    id: "handbody-spf", nama: "Hand & Body Lotion SPF 30", kategori: "kosmetik",
-    harga: 48000, hargaCoret: 0, gambar: "assets/img/skincare.jpg",
-    galeri: ["assets/img/handbody-spf-b.jpg", "assets/img/handbody-spf-c.jpg"],
-    rating: 4.8, terjual: "350+", badge: "",
-    varian: ["250 ml", "500 ml"],
-    deskripsi: "Losion badan dengan perlindungan SPF 30, membantu menjaga kulit tetap lembap dan melindungi dari sinar matahari saat beraktivitas di luar ruangan."
-  },
-  {
-    id: "lulur-kopi", nama: "Lulur & Body Scrub Kopi Arabika", kategori: "kosmetik",
-    harga: 45000, hargaCoret: 0, gambar: "assets/img/skincare.jpg",
-    galeri: ["assets/img/lulur-kopi-b.jpg", "assets/img/lulur-kopi-c.webp"],
-    rating: 4.7, terjual: "170+", badge: "",
-    varian: ["250 gr"],
-    deskripsi: "Scrub alami dari kopi arabika dan madu untuk mengangkat sel kulit mati. Dipakai 2x seminggu, kulit terasa lebih halus dan segar."
-  },
-  {
-    id: "gift-set-bodycare", nama: "Body Care Gift Set (Kado Cantik)", kategori: "kosmetik",
-    harga: 110000, hargaCoret: 140000, gambar: "assets/img/skincare.jpg",
-    galeri: ["assets/img/gift-set-bodycare-b.jpg", "assets/img/gift-set-bodycare-c.png"],
-    rating: 4.9, terjual: "85+", badge: "Baru",
-    varian: ["Blush", "Cream", "Mix"],
-    deskripsi: "Paket kado berisi sabun, body butter, dan scrub kecil dalam kotak cantik. Cocok untuk hadiah ulang tahun, hantaran, atau seserahan ibu."
-  },
-
   /* ---------- BARANG DAGANGAN CICHA (tokocicha.my.id) ---------- */
   {
     id: "misschique-retinol-serum", nama: "Misschique Encapsulated Retinol Serum 20 ml", kategori: "skincare",
@@ -477,14 +410,14 @@ window.SA_DATA = {
 ],
 
   TESTIMONI: [
+  { nama: "Bapak Hendra", kota: "Surabaya", bintang: 5, teks: "Beli treadmill elektrik untuk di rumah, diantar dan langsung dirakitkan sampai siap pakai. Mesinnya halus dan bergaransi resmi." },
   { nama: "Ummi Rina", kota: "Sidoarjo", bintang: 5, teks: "Mukena travelnya ringan banget, dipakai sholat di perjalanan jadi enak. Packing rapi dan dikirim cepat, alhamdulillah." },
-  { nama: "Pak Andi", kota: "Surabaya", bintang: 5, teks: "Pesan paket perlengkapan umroh untuk ibu, semua lengkap dalam satu paket jadi tidak perlu beli satu-satu. Harganya masuk." },
-  { nama: "Dina", kota: "Gresik", bintang: 5, teks: "Minyak wanginya wangi dan tahan lama, harganya ramah. Sudah repeat order tiga kali untuk hadiah keluarga." },
+  { nama: "Pak Andi", kota: "Gresik", bintang: 5, teks: "Pesan paket perlengkapan umroh untuk ibu, semua lengkap dalam satu paket jadi tidak perlu beli satu-satu. Harganya masuk." },
   { nama: "Bu Sari", kota: "Surabaya", bintang: 5, teks: "Selain belanja, saya juga pakai jasanya bikin website toko. Komunikatif, hasilnya rapi, dan diajari cara update sendiri." }
 ],
 
   FAQ: [
-  { q: "Apakah produknya halal dan original?", a: "Ya. Semua produk parfum dan perawatan tubuh yang dijual dipilih dari supplier terpercaya, bebas alkohol untuk minyak wangi, dan tidak mengandung bahan yang diharamkan. Jika ada sertifikasi halal dari produsen, bisa kami kirimkan foto labelnya sebelum Anda memesan." },
+  { q: "Apakah produknya original dan bergaransi?", a: "Ya. Seluruh alat fitness memiliki garansi resmi, dan produk busana muslim, perlengkapan ibadah, skincare, serta kebutuhan rumah tangga dipilih langsung dari supplier terpercaya dan aman digunakan." },
   { q: "Bagaimana cara memesan?", a: "Pilih produk, masukkan ke keranjang, lalu klik “Checkout via WhatsApp”. Pesanan Anda otomatis tersusun rapi dan bisa langsung dikirim ke WhatsApp kami. Bisa juga langsung chat tanpa lewat keranjang." },
   { q: "Apakah bisa COD atau bayar di tempat?", a: "Bisa. Untuk area Surabaya dan sekitarnya tersedia COD (bayar saat barang diterima) atau ambil sendiri di titik yang disepakati. Untuk luar kota, pembayaran melalui transfer bank, QRIS, atau e-wallet, lalu barang dikirim via ekspedisi." },
   { q: "Ongkos kirimnya berapa?", a: "Ongkir dalam kota Surabaya mulai Rp12.000 dan gratis untuk belanja minimal Rp250.000 (area tertentu). Luar kota mengikuti tarif ekspedisi pilihan Anda — akan kami hitung dulu sebelum Anda membayar." },
