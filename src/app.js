@@ -148,6 +148,7 @@ function siapkanFotoPemilik() {
   if (!kotak) return;
   const img = $(".brand-photo-img", kotak);
   if (!img) { kotak.classList.add("is-kosong"); return; }
+  if (img.getAttribute("src") === "assets/foto-sentot.jpg") img.src = "assets/foto-sentot.jpg?v=2";
   const perbarui = () => kotak.classList.toggle("is-kosong", !(img.complete && img.naturalWidth > 0));
   img.addEventListener("load", perbarui);
   img.addEventListener("error", () => kotak.classList.add("is-kosong"));
