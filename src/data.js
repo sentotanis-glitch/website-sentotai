@@ -8,7 +8,7 @@
    (Mengedit berkas ini langsung juga boleh, tapi lebih rawan salah ketik.)
    ===================================================================== */
 window.SA_DATA = {
-  _t: 1796423481948,   // penanda versi (diisi otomatis oleh build/admin)
+  _t: 1796424177634,   // penanda versi (diisi otomatis oleh build/admin)
 
   PROFIL: {
   brandJasa: "SENTOT AI",              // divisi jasa & teknologi
@@ -218,8 +218,8 @@ window.SA_DATA = {
   },
   {
     id: "ihram-sabuk", nama: "Kain Ihram + Sabuk Haji Pria", kategori: "haji",
-    harga: 150000, hargaCoret: 0, gambar: "assets/img/hero.jpg",
-    galeri: ["assets/img/ihram-sabuk-b.jpg", "assets/img/ihram-sabuk-c.jpg"],
+    harga: 150000, hargaCoret: 0, gambar: "assets/img/ihram-sabuk-b.jpg",
+    galeri: ["assets/img/ihram-sabuk-c.jpg"],
     rating: 4.8, terjual: "110+", badge: "",
     varian: ["Standar", "Jumbo"],
     deskripsi: "Kain ihram katun tebal nyaman dipakai, dilengkapi sabuk/kantong uang haji anti air. Aman untuk menyimpan uang, kartu, dan dokumen penting."
