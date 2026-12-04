@@ -8,7 +8,7 @@
    (Mengedit berkas ini langsung juga boleh, tapi lebih rawan salah ketik.)
    ===================================================================== */
 window.SA_DATA = {
-  _t: 1796424177634,   // penanda versi (diisi otomatis oleh build/admin)
+  _t: 1796425960974,   // penanda versi (diisi otomatis oleh build/admin)
 
   PROFIL: {
   brandJasa: "SENTOT AI",              // divisi jasa & teknologi

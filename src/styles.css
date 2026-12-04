@@ -84,12 +84,11 @@ p{margin:0 0 1rem}
 .site-header .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
 .brand{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0}
 .brand-mark{
-  width:44px;height:44px;flex:0 0 44px;border-radius:12px;
-  background:linear-gradient(140deg,var(--green-900),var(--green-700));
-  color:var(--gold-400);display:grid;place-items:center;
-  font-family:var(--serif);font-weight:700;font-size:.95rem;letter-spacing:.5px;
-  box-shadow:var(--shadow-sm);border:1px solid rgba(201,162,39,.45);
+  width:50px;height:50px;flex:0 0 50px;border-radius:12px;
+  display:grid;place-items:center;overflow:hidden;
+  filter:drop-shadow(0 2px 6px rgba(6,42,31,.22));
 }
+.brand-mark img{width:100%;height:100%;object-fit:contain;display:block}
 .brand-text{min-width:0}
 .brand-text strong{display:block;font-family:var(--serif);font-size:1.06rem;line-height:1.15;letter-spacing:.02em}
 .brand-text span{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
@@ -256,10 +255,10 @@ section{padding:64px 0}
   color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.3)
 }
 .hero-owner-badge{
-  width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
-  background:linear-gradient(135deg,var(--gold-600),var(--gold-400));
-  color:#2b1f02;font-family:var(--serif);font-weight:700;font-size:.76rem;letter-spacing:.06em;flex:0 0 32px
+  width:34px;height:34px;border-radius:8px;display:grid;place-items:center;overflow:hidden;
+  flex:0 0 34px;filter:drop-shadow(0 2px 5px rgba(0,0,0,.35))
 }
+.hero-owner-badge img{width:100%;height:100%;object-fit:contain;display:block}
 .hero-owner-tag strong{display:block;font-family:var(--serif);font-size:.92rem;line-height:1.2;color:#fff}
 .hero-owner-tag span{display:block;font-size:.73rem;color:var(--gold-400);letter-spacing:.03em}
 .hero-banner-body{
@@ -570,7 +569,7 @@ footer.site-footer{background:var(--green-950);color:#a9c2b6;padding:44px 0 28px
   .hero-banner-media img{object-position:38% center}
   .hero-top-pill{display:none}
   .hero-owner-tag{right:10px;bottom:8px;padding:5px 10px;border-radius:999px;gap:7px}
-  .hero-owner-badge{width:22px;height:22px;font-size:.6rem;flex:0 0 22px;border-radius:999px}
+  .hero-owner-badge{width:24px;height:24px;flex:0 0 24px;border-radius:6px}
   .hero-owner-tag strong{font-size:.74rem}
   .hero-owner-tag span{font-size:.61rem}
   .hero-banner-body{padding:18px 16px}
