@@ -60,6 +60,26 @@ Catatan kecil:
 - Skrip sekali pakai yang dipakai untuk memasukkan semuanya: `node scripts/pasang-produk-cicha.cjs`
   (setelahnya wajib `node scripts/sync-panel.cjs`, lalu `ADMIN_PASSWORD='...' node scripts/test-auth.cjs`).
 
+## 1c. Produk unggulan dari tokofitnesssurabaya.com
+
+Katalog kini juga memuat **18 produk alat fitness unggulan** dari **Toko Fitness Surabaya** (`tokofitnesssurabaya.com`),
+mewakili ke-**9 kategori asli** (masing-masing 2 barang lengkap dengan foto galeri, harga, varian, dan spesifikasi):
+
+| Kategori baru di website | Isi (2 barang unggulan per kategori) |
+|---|---|
+| **Commercial Fitness** (2) | Leg Press Hack Squat 2in1 Combo BM-LPHS2050, Smith Machine MultiGym TL-099 (Free Rubber Plate 40kg) |
+| **Treadmill & Walking Pad** (2) | Treadmill Electric TL-66 Motor DC 2.5HP Auto Incline, Treadmill Walking Pad TL-555 Auto Incline Motor 2HP |
+| **Sepeda Statis & Crosstrainer** (2) | Sepeda Statis Orbitrack Plat TL-8290, Sepeda Statis Spinning Bike TL-960 |
+| **Home Gym & Bench Press** (2) | Home Gym 1 Sisi TL-HG-009 Beban 75kg, Adjustable Bench BM-102 |
+| **Fitness Outdoor** (2) | Lat Pull Down 2 Seat Outdoor Total Fitness, Elliptical Machine Outdoor Total Fitness |
+| **Dumbell & Weight Plate** (2) | Dumbell Set Chrome 30kg + Connector Barbell, Rubber Plate Elite 10kg Lubang Olympic 5cm |
+| **Stick & Accessories** (2) | Lat Pull Down Bar BM-A218 Solid Chrome, Curl Bar Handle 28" Solid Chrome |
+| **Sparepart** (2) | Weight Stack Import 1 Set 75kg, Pulley Roda Aluminium Tali Sling 9cm |
+| **Rubber Flooring** (2) | Rubber Flooring Roll Uk. 1x10m Tebal 8mm, Rubber Flooring Tile Uk. 50x50cm Tebal 15mm |
+
+- Semua pesanan dan tombol tanya stok tetap mengarah ke WhatsApp utama (**088214949749**).
+- Skrip pemasang: `node scripts/pasang-produk-fitness.cjs` (diikuti `node scripts/sync-panel.cjs` dan `scripts/test-auth.cjs`).
+
 ## 2. Isi repository
 
 | Berkas / folder | Keterangan |
@@ -67,6 +87,7 @@ Catatan kecil:
 | `index.html`, `src/{data,app,styles}.*`, `assets/` | Toko publik. Konten tetap diedit lewat panel |
 | `assets/img/cicha/` | 13 foto produk dari tokocicha.my.id (bagian 1b) |
 | `scripts/pasang-produk-cicha.cjs` | Skrip sekali pakai: memasukkan produk Cicha + merapikan `index.html` dari sumber `src/` |
+| `scripts/pasang-produk-fitness.cjs` | Skrip pemasang 18 produk unggulan & 9 kategori dari tokofitnesssurabaya.com |
 | `assets/logo-sc.jpg` | Logo Sofia Collection, **800×800 (persegi)** — tampil 96×96 px di kartu brand |
 | `assets/foto-sentot.jpg` | Foto Anda untuk kartu **SENTOT AI** (persegi, min. 400×400). Belum ada? Slot otomatis menampilkan monogram "S" dengan lencana **SAI** tetap di pojoknya |
 | `api/admin.js` | Titik masuk Vercel Function (login, logout, sesi, panel, proxy GitHub) |
