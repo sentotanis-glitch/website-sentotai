@@ -92,7 +92,7 @@ const subtotal = () => KERANJANG.reduce((s, i) => s + i.harga * i.qty, 0);
 
 /* ---------- WhatsApp ---------- */
 const waLink = pesan => `https://wa.me/${PROFIL.wa}?text=${encodeURIComponent(pesan)}`;
-const waUmum = () => waLink(`Assalamualaikum ${PROFIL.brandJasa} 🙏\nSaya mau tanya-tanya soal produk ${PROFIL.brandToko} / layanan jasa yang tersedia.`);
+const waUmum = () => waLink(`Assalamualaikum ${PROFIL.brandJasa} × ${PROFIL.brandToko} 🙏\nSaya mau tanya-tanya soal produk (Alat Fitness / ${PROFIL.brandToko}) atau layanan jasa yang tersedia.`);
 
 function bukaWA(pesan) {
   const url = waLink(pesan);
@@ -226,7 +226,7 @@ function renderProduk() {
   $$("#grid [data-add]").forEach(b => b.addEventListener("click", () => tambah(String(b.dataset.add), 1, true)));
   $$("#grid [data-tanya]").forEach(b => b.addEventListener("click", () => {
     const p = PRODUK.find(x => x.id === b.dataset.tanya);
-    bukaWA(`Assalamualaikum ${PROFIL.brandToko} 🙏\nSaya mau tanya produk ini:\n• ${p.nama}\n• Harga: ${p.harga > 0 ? rupiah(p.harga) : "mohon info harga terbaru"}\n\nApakah stoknya ready dan bisa kirim ke kota saya?`);
+    bukaWA(`Assalamualaikum ${PROFIL.brandJasa} × ${PROFIL.brandToko} 🙏\nSaya mau tanya produk ini:\n• Produk: ${p.nama}\n• Kategori: ${namaKategori(p.kategori)}\n• Harga: ${p.harga > 0 ? rupiah(p.harga) : "mohon info harga terbaru"}\n\nApakah stoknya ready dan bisa kirim ke alamat saya?`);
   }));
   $$("#grid [data-detail]").forEach(m => m.addEventListener("click", () => bukaDetail(String(m.dataset.detail))));
 }
@@ -372,7 +372,7 @@ function bukaDetail(id) {
   $("#dqMinus").addEventListener("click", () => { q = Math.max(1, q - 1); $("#dqv").textContent = q; });
   $("#dqPlus").addEventListener("click", () => { q = Math.min(99, q + 1); $("#dqv").textContent = q; });
   $("#dAdd").addEventListener("click", () => { tambah(p.id, q, true); tutupModal("#detailModal"); bukaDrawer(); });
-  $("#dWa").addEventListener("click", () => bukaWA(`Assalamualaikum ${PROFIL.brandToko} 🙏\nSaya mau tanya produk:\n• ${p.nama}\n• Harga: ${p.harga > 0 ? rupiah(p.harga) : "mohon info harga terbaru"}\n• Varian: ${p.varian.join(" / ")}\n\nStoknya ready?`));
+  $("#dWa").addEventListener("click", () => bukaWA(`Assalamualaikum ${PROFIL.brandJasa} × ${PROFIL.brandToko} 🙏\nSaya mau tanya produk:\n• Produk: ${p.nama}\n• Kategori: ${namaKategori(p.kategori)}\n• Harga: ${p.harga > 0 ? rupiah(p.harga) : "mohon info harga terbaru"}\n• Varian: ${p.varian.join(" / ")}\n\nApakah stoknya ready?`));
   bukaModal("#detailModal");
 }
 

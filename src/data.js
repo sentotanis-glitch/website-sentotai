@@ -8,7 +8,7 @@
    (Mengedit berkas ini langsung juga boleh, tapi lebih rawan salah ketik.)
    ===================================================================== */
 window.SA_DATA = {
-  _t: 1796421203330,   // penanda versi (diisi otomatis oleh build/admin)
+  _t: 1796422233201,   // penanda versi (diisi otomatis oleh build/admin)
 
   PROFIL: {
   brandJasa: "SENTOT AI",              // divisi jasa & teknologi
@@ -468,20 +468,6 @@ window.SA_DATA = {
     wa: "Assalamualaikum SENTOT AI, saya mau pesan jasa desain logo / konten sosmed.\nNama usaha saya: \nBergerak di bidang: "
   },
   {
-    id: "titip-beli", ico: "box", foto: "assets/img/jasa-kurir.jpg", nama: "Jasa Titip Beli & Antar Barang",
-    tagline: "Belanja atau ambil paket lalu diantar ke alamat Anda. Area Surabaya & sekitarnya.",
-    harga: "Mulai Rp10.000", satuan: "sekali antar",
-    fitur: ["Same-day area Surabaya", "Bantu belanja bahan / barang titipan", "Ambil paket dari ekspedisi atau toko", "Foto bukti serah terima", "Bisa langganan harian / mingguan"],
-    wa: "Assalamualaikum, saya mau pakai jasa antar barang.\nTitik jemput: \nTitik antar: \nBarang yang diantar: \nWaktu: "
-  },
-  {
-    id: "dokumen", ico: "file", nama: "Jasa Antar Dokumen & Surat Penting",
-    tagline: "Dokumen, surat, atau berkas penting diantar cepat dan aman dengan bukti foto.",
-    harga: "Mulai Rp15.000", satuan: "sekali antar",
-    fitur: ["Antar ke kantor, sekolah, atau instansi", "Pengiriman via ekspedisi juga bisa", "Dikabari prosesnya secara berkala", "Bukti foto + tanda terima", "Bisa sekaligus urus ambil berkas"],
-    wa: "Assalamualaikum, saya mau pakai jasa antar dokumen.\nJenis dokumen: \nDari: \nKe: \nHarus sampai kapan: "
-  },
-  {
     id: "tenaga-bantu", ico: "hand", nama: "Tenaga Bantu Serba Bisa (Harian)",
     tagline: "Butuh tambahan tenaga untuk urusan apa saja? Saya siap bantu sesuai kebutuhan Anda.",
     harga: "Mulai Rp150.000", satuan: "per hari (4 jam)",
@@ -503,7 +489,7 @@ window.SA_DATA = {
   { q: "Apakah bisa COD atau bayar di tempat?", a: "Bisa. Untuk area Surabaya dan sekitarnya tersedia COD (bayar saat barang diterima) atau ambil sendiri di titik yang disepakati. Untuk luar kota, pembayaran melalui transfer bank, QRIS, atau e-wallet, lalu barang dikirim via ekspedisi." },
   { q: "Ongkos kirimnya berapa?", a: "Ongkir dalam kota Surabaya mulai Rp12.000 dan gratis untuk belanja minimal Rp250.000 (area tertentu). Luar kota mengikuti tarif ekspedisi pilihan Anda — akan kami hitung dulu sebelum Anda membayar." },
   { q: "Bisa custom order, misalnya satu paket perlengkapan umroh lengkap?", a: "Sangat bisa. Kami sering menyiapkan paket sesuai kebutuhan dan budget, termasuk untuk diserahkan ke jamaah atau dibagikan ke keluarga. Kirimkan daftar kebutuhan Anda via WhatsApp untuk kami buatkan penawaran." },
-  { q: "Untuk jasa antar barang dan dokumen, areanya di mana?", a: "Pengantaran same-day melayani area Surabaya, serta Sidoarjo dan Gresik untuk jam tertentu. Untuk luar kota, pengiriman memakai ekspedisi dengan estimasi 1–4 hari kerja." },
+  { q: "Untuk alat fitness, apakah bisa dikirim sekaligus dirakitkan di rumah?", a: "Bisa. Untuk wilayah Surabaya, Sidoarjo, dan Gresik tersedia layanan pengiriman sekaligus pemasangan/perakitan di tempat. Untuk pengiriman luar kota ke seluruh Indonesia, unit dikirim aman menggunakan ekspedisi pilihan Anda." },
   { q: "Belum pernah punya website, apakah tetap bisa dibantu?", a: "Bisa. Kami bantu dari nol: pemilihan nama domain, pembuatan website, sampai website bisa dibuka calon pembeli. Anda cukup menyiapkan foto produk dan daftar harga, sisanya kami kerjakan dan Anda diajari cara mengelolanya." }
 ]
 };
