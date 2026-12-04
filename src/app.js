@@ -136,7 +136,7 @@ function renderProfil() {
 
   const tk = $("#trustRow");
   if (tk) tk.innerHTML = [
-    "Halal & original", "Bisa COD area Surabaya", "Same-day Surabaya", "Terima custom order"
+    "100% Original & bergaransi", "Kirim & pasang Surabaya", "Bisa COD area Surabaya", "Respon cepat via WA"
   ].map(t => `<li>${svg("check", 15)} ${t}</li>`).join("");
 }
 
