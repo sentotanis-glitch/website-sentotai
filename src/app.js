@@ -374,6 +374,9 @@ function bukaDetail(id) {
   $("#dqPlus").addEventListener("click", () => { q = Math.min(99, q + 1); $("#dqv").textContent = q; });
   $("#dAdd").addEventListener("click", () => { tambah(p.id, q, true); tutupModal("#detailModal"); bukaDrawer(); });
   $("#dWa").addEventListener("click", () => bukaWA(`Assalamualaikum ${PROFIL.brandJasa} × ${PROFIL.brandToko} 🙏\nSaya mau tanya produk:\n• Produk: ${p.nama}\n• Kategori: ${namaKategori(p.kategori)}\n• Harga: ${p.harga > 0 ? rupiah(p.harga) : "mohon info harga terbaru"}\n• Varian: ${p.varian.join(" / ")}\n\nApakah stoknya ready?`));
+  if (typeof window.fbq === "function" && p.harga > 0) {
+    try { window.fbq("track", "ViewContent", { content_ids: [p.id], content_name: p.nama, content_type: "product", value: p.harga, currency: "IDR" }); } catch (e) {}
+  }
   bukaModal("#detailModal");
 }
 
@@ -464,6 +467,12 @@ function init() {
 
   // tahun di footer
   $("#tahun").textContent = new Date().getFullYear();
+
+  // buka otomatis detail produk bila datang dari link Katalog WhatsApp (?produk=...)
+  try {
+    const pid = new URLSearchParams(window.location.search).get("produk");
+    if (pid && PRODUK.some(x => x.id === pid)) bukaDetail(pid);
+  } catch (e) {}
 }
 
 document.addEventListener("DOMContentLoaded", init);
